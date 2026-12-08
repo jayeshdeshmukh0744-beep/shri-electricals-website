@@ -52,7 +52,7 @@
     .hero-meta{display:flex;gap:24px;flex-wrap:wrap;margin-top:34px;color:#aebaca;font-size:12px}
     .hero-meta strong{display:block;color:#fff;font-size:13px}
     .hero-photo{position:relative;min-height:440px}
-    .hero-photo img{width:100%;height:440px;object-fit:cover;border-radius:30px;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+    .hero-photo img,.hero-photo video{display:block;width:100%;height:440px;object-fit:cover;border-radius:30px;box-shadow:0 30px 80px rgba(0,0,0,.35)}
     .photo-tag{position:absolute;left:-22px;bottom:28px;background:var(--lime);color:var(--ink);padding:16px 20px;border-radius:18px;box-shadow:var(--shadow);font-weight:800;font-size:13px}
     .photo-tag small{display:block;font-size:10px;font-weight:700;opacity:.7}
     .trust-strip{background:#fff;border-bottom:1px solid var(--line)}
@@ -118,13 +118,13 @@
     .mobile-bar{display:none}
     .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
     .reveal.visible{opacity:1;transform:none}
-    @media(max-width:900px){nav{gap:14px}.hero-grid{gap:30px}.hero-photo,.hero-photo img{min-height:380px;height:380px}.services{grid-template-columns:repeat(2,1fr)}.about-grid,.booking-grid{gap:35px}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-grid img:first-child{grid-column:1/-1}}
+    @media(max-width:900px){nav{gap:14px}.hero-grid{gap:30px}.hero-photo,.hero-photo img,.hero-photo video{min-height:380px;height:380px}.services{grid-template-columns:repeat(2,1fr)}.about-grid,.booking-grid{gap:35px}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-grid img:first-child{grid-column:1/-1}}
     @media(max-width:700px){
       .container{width:min(100% - 30px,560px)}.topline{font-size:10px}.nav{height:68px}.brand-name{font-size:14px}.brand-mark{width:39px;height:39px}
       nav{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 22px 22px;background:var(--ink);flex-direction:column;align-items:stretch;gap:0;border-top:1px solid #334155}
       nav.open{display:flex}nav a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08)}
       .nav-actions .btn{display:none}.menu-btn{display:block}
-      .hero{padding:58px 0 64px}.hero-grid{grid-template-columns:1fr;gap:35px}h1{font-size:47px}.hero-copy{font-size:14px}.hero-photo,.hero-photo img{height:310px;min-height:310px}.photo-tag{left:12px;bottom:14px}
+      .hero{padding:58px 0 64px}.hero-grid{grid-template-columns:1fr;gap:35px}h1{font-size:47px}.hero-copy{font-size:14px}.hero-photo,.hero-photo img,.hero-photo video{height:310px;min-height:310px}.photo-tag{left:12px;bottom:14px}
       .trust-grid{grid-template-columns:1fr;gap:14px;padding:19px 0}.trust-item{justify-content:flex-start}
       section{padding:62px 0}.section-head{display:block}.section-head p{margin-top:14px}.services{grid-template-columns:1fr}.service-card p{min-height:0}
       .about-grid,.booking-grid,.contact-grid{grid-template-columns:1fr}.about-photo img{height:310px}.about-card{right:10px}
@@ -178,8 +178,11 @@
           <div class="hero-meta"><div><strong>Local service</strong>Zingabai Takli, Nagpur</div><div><strong>Direct contact</strong>Speak to the shop</div></div>
         </div>
         <div class="hero-photo">
-          <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1100&q=85" alt="Electrical technician working on a home electrical installation" fetchpriority="high">
-          <div class="photo-tag">Local help. Practical solutions.<small>SHRI ELECTRICALS · NAGPUR</small></div>
+          <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1100&q=85" aria-label="Gas stove repair and servicing video">
+            <source src="./gemini_generated_video_1324ce81.mp4" type="video/mp4">
+            Your browser does not support HTML video.
+          </video>
+          <div class="photo-tag">Gas stove repair & servicing<small>SHRI ELECTRICALS · NAGPUR</small></div>
         </div>
       </div>
     </section>
